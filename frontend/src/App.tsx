@@ -121,7 +121,7 @@ function App() {
         <CardKips
           Icon={Users}
           label="Total de Alunos"
-          value={String(state.filteredAlunos?.length)}
+          value={String(state.filteredAlunos?.length ?? 0)}
         />
         <CardKips
           Icon={BookOpen}
