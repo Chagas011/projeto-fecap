@@ -16,6 +16,10 @@ export class UpdateAlunoUseCase {
     if (!aluno) {
       throw new Error("Aluno nao encontrado");
     }
+
+    if (idade && idade < 16) {
+      throw new Error("Idade do aluno não atende aos requisitos");
+    }
     aluno.nome = nome ?? aluno.nome;
     aluno.idade = idade ?? aluno.idade;
     aluno.curso = curso ?? aluno.curso;
